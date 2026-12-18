@@ -7,7 +7,7 @@ A steampunk-themed Persian (RTL) AI web app: chat with an oracle that can search
 
 یک اپلیکیشن وب فارسی با تم استیم‌پانک: چت هوشمند با جستجوی وب، و پرسش و پاسخ از روی فایل‌های خودتان.
 
-![Home](screenshots/home.png)
+![Home](home.png)
 
 </div>
 
@@ -25,11 +25,11 @@ A steampunk-themed Persian (RTL) AI web app: chat with an oracle that can search
 
 | Oracle Chat | Document Oracle (RAG) |
 |---|---|
-| ![Chat](screenshots/chat.png) | ![RAG](screenshots/rag.png) |
+| ![Chat](chat.png) | ![RAG](rag.png) |
 
 | About the creator |
 |---|
-| ![About](screenshots/about.png) |
+| ![About](about.png) |
 
 ## 🧰 Tech Stack
 
@@ -110,7 +110,7 @@ Ancient-Chatbot/
 ├── mysit/               # Django project settings and URLs
 ├── templates/chat/      # HTML pages
 ├── statics/             # CSS and JavaScript
-├── screenshots/         # README images
+├── home.png, chat.png, rag.png, about.png   (README images)
 ├── manage.py
 └── requirements.txt
 ```
