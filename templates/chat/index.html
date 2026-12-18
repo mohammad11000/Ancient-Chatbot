@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="fa">
+<head>
+<meta charset="utf-8">
+<title>دایرةالمعارف کهن – انتخاب دانا</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&family=Cinzel:wght@500;700&family=Amiri:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+<div class="frame home">
+ <header class="head">
+  <span class="orb" aria-hidden="true"></span>
+  <div class="plate"><b>دایرةالمعارف کهن</b><small>THE CELESTIAL ORACLE v1.0</small></div>
+  <span class="orb" aria-hidden="true"></span>
+ </header>
+ <main class="hero">
+  <h1>دانای خود را برگزین</h1>
+  <p>Choose your oracle</p>
+  <div class="modes">
+   <a class="mode" href="{% url "chat_normal" %}"><span class="ic" aria-hidden="true">🔭</span><b>چت معمولی</b><small>ORACLE CHAT</small><span class="d">با دانای اسرار آزادانه گفتگو کن و از هر موضوعی بپرس.</span><i class="go">ورود ⟶</i></a>
+   <a class="mode" href="{% url "chat_rag" %}"><span class="ic" aria-hidden="true">📜</span><b>پرسش از فایل (RAG)</b><small>DOCUMENT ORACLE</small><span class="d">فایل خود را بارگذاری کن و از محتوای آن بپرس.</span><i class="go">ورود ⟶</i></a>
+  </div>
+  <div>
+    <a class="creator-link" href='{% url "about_me" %}'>درباره سازنده</a>
+  </div>
+ </main>
+</div>
+</body>
+</html>

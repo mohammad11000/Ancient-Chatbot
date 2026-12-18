@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>درباره سازنده – دایرةالمعارف کهن</title>
+<meta name="claude:search" content="صفحهٔ «درباره سازنده» برای اپلیکیشن دایرةالمعارف کهن (The Celestial Oracle). طراحی استیم‌پانکی با قاب چوبی، دکمه‌های برنجی و کاغذ پوستی. شامل معرفی سازنده، مهارت‌ها، ابزارهای ساخت و راه‌های ارتباطی.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="{% static "css/style2.css" %}">
+</head>
+<body>
+<div class="frame">
+  <header class="bar">
+    <span class="orb l"></span><span class="orb r"></span>
+    <div class="pill"><b>دایرةالمعارف کهن</b><small class="en">THE CELESTIAL ORACLE v1.0</small></div>
+  </header>
+
+  <main class="paper">
+    <h1>سازندهٔ دانا</h1>
+    <p class="sub en">The Artisan Behind the Oracle</p>
+
+    <section class="wood profile" aria-label="معرفی سازنده">
+      <div class="portrait" aria-hidden="true">
+        <svg viewBox="0 0 64 64" fill="none" stroke="#f0c866" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="32" cy="22" r="10"/><path d="M12 54c2-12 10-18 20-18s18 6 20 18"/>
+        </svg>
+      </div>
+      <div>
+        <h2>نام سازنده</h2>
+        <div class="role en">MohammadReza Adib</div>
+        <p>سلام من محمدرضا ادیب هستم سازنده دانا یک برنامه صرفا برای دست گرمی و فان درست شده است</p>
+      </div>
+    </section>
+
+    <div class="grid">
+      <section class="wood box">
+        <h3>مهارت‌ها</h3>
+        <ul class="chips">
+          <li>هوش مصنوعی</li><li>پایتون</li><li>جاوااسکریپت</li><li>RAG</li><li>طراحی رابط</li>
+        </ul>
+      </section>
+      <section class="wood box">
+        <h3>این پروژه با چه ساخته شد</h3>
+        <ul class="tools">
+          <li>مدل زبانی برای چت معمولی</li>
+          <li>جستجوی برداری برای پرسش از فایل</li>
+          <li>رابط وب فارسی و راست‌به‌چپ</li>
+        </ul>
+      </section>
+    </div>
+
+    <section class="wood contact">
+      <h3>ارتباط با سازنده</h3>
+      <div class="links">
+        <a class="btn" href="mailto:m34210714@gmail.com">ایمیل</a>
+        <a class="btn" href="https://github.com/mohammad11000">گیت‌هاب</a>
+        <a class="btn" href="https://t.me/Mohammad110am">تلگرام</a>
+      </div>
+    </section>
+
+    <div class="back"><a class="btn" href="{% url "index" %}">بازگشت به صفحهٔ اصلی</a></div>
+    <p class="note">نسخهٔ ۱٫۰ · ساخته‌شده با دقت و کمی کنجکاوی</p>
+  </main>
+</div>
+</body>
+</html>

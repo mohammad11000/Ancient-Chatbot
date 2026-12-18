@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="fa">
+<head>
+<meta charset="utf-8">
+<title>دایرةالمعارف کهن – The Celestial Oracle</title>
+<meta name="claude:search" content="قالب فرانت‌اند یک چت‌بات با تم دانشنامه‌ی باستانی و اسطرلاب. پوسته‌ی چوبی با قاب برنز، نوار کناری موضوعات، طومار پوستی برای پاسخ‌ها و کادر ورودی با دکمه‌ی قطب‌نما. شبیه رابط‌های فانتزی و استیم‌پانک.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&family=Cinzel:wght@500;700&family=Amiri:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    {% csrf_token %}
+<div class="frame">
+ <aside class="side">
+  <div class="brand">
+   <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="#3a2414" stroke="#d9a441" stroke-width="4"/><circle cx="50" cy="50" r="34" fill="none" stroke="#d9a441" stroke-width="2"/><circle cx="50" cy="50" r="20" fill="none" stroke="#d9a441" stroke-width="1.5" stroke-dasharray="3 3"/><path d="M14 66 L86 34" stroke="#f3e2b8" stroke-width="4" stroke-linecap="round"/><path d="M50 4v92M4 50h92" stroke="#d9a441" stroke-width="1"/><circle cx="50" cy="50" r="5" fill="#d9a441"/></svg>
+   <div><b>الکاتب الأعظم</b><small>ANCIENT ORACLE AI</small><em>سروش باستان</em><small>THE OLD WISDOM</small></div>
+  </div>
+  <button class="newp" id="newp">＋ New Parchment / لوح جدید</button>
+  <ul class="list" id="topics"></ul>
+  <div class="foot">
+   <svg width="46" height="46" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="#3a2414" stroke="#d9a441" stroke-width="5"/><path d="M50 14 62 50 50 86 38 50Z" fill="#d9a441"/><path d="M14 50 50 38 86 50 50 62Z" fill="#f3e2b8"/></svg>
+   <div><b>Scribe // Session I</b><small><span class="dot"></span>ONLINE · ANCIENT CHRONICLES</small></div>
+   <span class="lamp" aria-hidden="true">🪔</span>
+  </div>
+ </aside>
+
+ <section class="main">
+  <header class="head">
+   <a class="back" href="{% url "index" %}">⟵ صفحه اصلی</a>
+   <div class="plate"><b>دایرةالمعارف کهن</b><small>THE CELESTIAL ORACLE v1.0</small></div>
+   <span class="orb" aria-hidden="true"></span>
+  </header>
+  <div class="chat" id="chat" aria-live="polite"></div>
+  <div class="chips" id="chips">
+   <button class="chip" data-q="استخراج تقویم">استخراج تقویم (Extract Calendar)</button>
+   <button class="chip" data-q="فلسفه نجوم">فلسفه نجوم (Philosophy of Stars)</button>
+   <button class="chip" data-q="ترسیم اسطرلاب">ترسیم اسطرلاب (Draw Astrolabe)</button>
+  </div>
+  <form class="input" id="form" onsubmit="return false">
+   <label class="box"><span class="pen" aria-hidden="true">🖋️</span>
+    <input id="q" autocomplete="off" placeholder="سؤال خود را در لوح بنگار…" aria-label="سؤال خود را بنویسید"></label>
+   <button class="send" id="send" type="button" aria-label="ارسال">
+    <svg width="46" height="46" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 4 58 42 96 50 58 58 50 96 42 58 4 50 42 42Z" fill="#8a5a12" opacity=".5"/><path d="M20 50 82 50 58 28M82 50 58 72" stroke="#fff3cf" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+   </button>
+   <span class="tag">Oracle Link · مکالمه اول</span>
+  </form>
+ </section>
+</div>
+
+<script src="{% static "js/script.js" %}"></script>
+</body>
+</html>
